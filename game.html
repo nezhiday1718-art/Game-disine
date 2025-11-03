@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новый проект</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Простой кликер</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #111;
+      color: white;
+      margin-top: 100px;
+    }
+    button {
+      font-size: 24px;
+      padding: 20px 40px;
+      background-color: #0078ff;
+      border: none;
+      border-radius: 12px;
+      color: white;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background-color: #005fd1;
+    }
+    h1 {
+      font-size: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="score">0</h1>
+  <button id="click-btn">Клик!</button>
+
+  <script>
+    let score = 0;
+    const scoreEl = document.getElementById('score');
+    const btn = document.getElementById('click-btn');
+
+    btn.addEventListener('click', () => {
+      score++;
+      scoreEl.textContent = score;
+    });
+  </script>
+</body>
+</html>
